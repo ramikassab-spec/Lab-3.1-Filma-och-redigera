@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f3ee;
+  color: #233346;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+.innehall {
+  width: calc(100% - 2rem);
+  max-width: 62rem;
+  margin-inline: auto;
+}
+
+.sidhuvud {
+  padding: clamp(2.25rem, 6vw, 4rem) 0 3rem;
+  color: #fff;
+  background: linear-gradient(120deg, #16324f, #214b6c);
+}
+
+.kurs {
+  margin: 0 0 0.65rem;
+  color: #f0d7b0;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.65rem);
+  line-height: 1.1;
+}
+
+.intro {
+  max-width: 52ch;
+  margin: 0.8rem 0 0;
+  color: #eef4fa;
+}
+
+.film {
+  margin: -1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid #d5dfeb;
+  border-radius: 0.85rem;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(22, 50, 79, 0.12);
+}
+
+.film iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #122436;
+}
+
+.filminfo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+}
+
+a {
+  color: #16466e;
+  font-weight: 650;
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 3px solid #8e5519;
+  outline-offset: 3px;
+}
+
+.avsnitt {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem 0 3rem;
+}
+
+section {
+  padding: clamp(1.1rem, 3vw, 1.75rem);
+  border: 1px solid #d5dfeb;
+  border-radius: 0.85rem;
+  background: #fff;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  color: #16324f;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+section p {
+  max-width: 68ch;
+  margin: 0;
+}
+
+section p + p {
+  margin-top: 0.8rem;
+}
+
+@media (min-width: 52rem) {
+  .avsnitt {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .helt-avsnitt {
+    grid-column: 1 / -1;
+  }
+}
+
+.film:focus-within {
+  outline: 3px solid #16466e;
+  outline-offset: 4px;
+}
